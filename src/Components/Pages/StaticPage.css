@@ -1,0 +1,146 @@
+/* src/pages/StaticPage.css */
+
+.static-page {
+  background-color: #eae4e4; /* Changed to a solid color for better visibility */
+  padding: 40px;
+  margin-top: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  line-height: 1.8;
+  
+}
+
+.static-page h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 10px;
+  
+}
+.static-page p {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 20px;
+}
+/* Social links styles for AboutPage */
+.social-links {
+  margin-top: 30px;
+}
+.social-links h3 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+.social-links a {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 16.5px;
+  transition: transform 0.3s;
+}
+.social-links a:hover {
+  transform: scale(1.15);
+}
+
+/* For Blogs Page */
+/* .blog-post {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.blog-post:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.post-meta {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.read-more {
+  font-weight: 600;
+  color: var(--accent-color);
+  text-decoration: none;
+} */
+
+/* Blog list and post styles */
+.blog-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  margin-top: 32px;
+}
+.blog-post {
+  background: linear-gradient(135deg, #f9f9f9, #a86ee1);
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+  overflow: hidden;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.blog-post:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 6px 24px rgba(0,0,0,0.13);
+}
+.blog-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.blog-content {
+  padding: 20px 18px 18px 18px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.blog-content h3 {
+  font-size: 22px;
+  margin: 0 0 8px 0;
+  color: var(--accent-color, #4a90e2);
+}
+.post-meta {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 10px;
+}
+.blog-content p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 16px;
+}
+.read-more {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--accent-color, #4a90e2);
+  text-decoration: none;
+  align-self: flex-start;
+  border-bottom: 1px solid var(--accent-color, #4a90e2);
+  transition: color 0.2s, border-color 0.2s;
+}
+.read-more:hover {
+  color: #222;
+  border-color: #222;
+}
+/* For Reviews Page */
+.review-card {
+  background-color: var(--background-color);
+  border-left: 5px solid var(--accent-color);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: #222 1px solid;
+  background: linear-gradient(135deg, #f9f9f9, #b1c67c);
+}
+.review-content {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+}
+.reviewer-name {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--accent-color);
+}

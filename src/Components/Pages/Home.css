@@ -1,0 +1,133 @@
+
+.home-container {
+  text-align: center;
+  padding: 2rem;
+}
+
+.home-container h1 {
+  margin-bottom: 2rem;
+  color: #333;
+  font-size: 3rem;
+  
+}
+
+/* .auth-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.login-button, .signup-button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-button {
+  background-color: #646cff;
+  color: white;
+}
+
+.login-button:hover {
+  background-color: #535bf2;
+}
+
+.signup-button {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.signup-button:hover {
+  background-color: #e0e0e0;
+} */
+ 
+/* section{
+    padding: 3rem 9%;
+}
+@media(max-width:991px){
+    section{
+        padding: 3rem 2rem;
+    }
+}
+ .home{
+    
+} 
+.home .row{
+    display: flex;
+    align-items: absolute;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+.home .row .content{
+    flex: 1 1 42rem;
+}
+.home .row .content h3{
+    color: var(--black);
+    font-size: 2rem;
+}
+.home .content p{
+    color: var(--light-color);
+    font-size: 1.5rem;
+    line-height: 2;
+    padding: 1rem 0;
+}
+.home .swiper{
+    flex: 1 1 42rem;
+    margin-top: 2rem;
+    text-align: center;
+}
+.home .book-list .swiper-slide img{
+    height: 25rem;
+}
+.home .book-list .swiper-slide:hover img{
+    transform: scale(1.1);
+} */
+.swiper {
+  width: 80%;
+  height: 50%;
+}
+
+.swiper-slide {
+  text-align: auto;
+  font-size: 18px;
+  background: #444;
+
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* .mySwiper h3 {
+  margin: 0px ;
+  top: 10px;
+  color: #000000;
+  font-size: 3rem;
+  display: flex;
+} */
+.swiper-slide img {
+  display: flex;
+  width: 100%;
+  height: 50vh;
+  object-fit: auto;
+}
+.swiper-container-wrapper {
+  position: relative; /* This is the parent container for a single section */
+  width: 100%;
+  margin-top: 100px;/* Example spacing */
+}
+
+.section-title {
+  position: absolute; /* This is the child element you want to position */
+  top: -50px;
+  margin-bottom: 10px;
+  left: 100px;
+  z-index: 10; /* Ensures the title is on top of the swiper */
+  font-size: 2em; /* Example styling */
+  color: #fff; /* Example styling */
+  background-color: rgba(0, 0, 0, 0.5); /* Example styling */
+  padding: 5px 10px;
+}

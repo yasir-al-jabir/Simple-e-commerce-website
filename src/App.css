@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    font-family: "Inter", sans-serif;
+    text-transform: capitalize;
+    /* transition: all 0.2s linear; */
+    transition: width none;
+    text-decoration: none;
+}
+:root{
+    --green: #2eeaa2;
+    --dark-color: #12e590;
+    --black: #444;
+    --light-color:#666;
+    --border:0.1rem solid rgba(0,0,0,0.1);
+    --border-hover:0.1rem solid var(--black);
+    --box-shadow:0 o.5rem 1rem rgba(0,0,0,0.1);
+}
+html{
+    font-size: 50%;
+    margin: 10px; /* Example margin for all pages */
+  border: 1px solid #ffffff; /* Example border */
+  min-height: calc(100vh - 40px);
+}
+

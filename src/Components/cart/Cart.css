@@ -1,0 +1,14 @@
+/* src/components/cart/Cart.css */
+.cart-container {
+  background-color: var(--secondary-color);
+  padding: 30px;
+  margin-top: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.cart-total {
+  text-align: right;
+  margin-top: 20px;
+  border-top: 2px solid var(--border-color);
+  padding-top: 20px;
+}
